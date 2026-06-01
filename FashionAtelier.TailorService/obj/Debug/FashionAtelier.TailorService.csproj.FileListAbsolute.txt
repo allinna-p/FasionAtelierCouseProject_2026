@@ -1,0 +1,11 @@
+D:\Навчання\3 курс\КУРСОВА ТПр\FashionAtelier\FashionAtelier.TailorService\bin\Debug\FashionAtelier.TailorService.dll
+D:\Навчання\3 курс\КУРСОВА ТПр\FashionAtelier\FashionAtelier.TailorService\bin\Debug\FashionAtelier.TailorService.pdb
+D:\Навчання\3 курс\КУРСОВА ТПр\FashionAtelier\FashionAtelier.TailorService\bin\Debug\FashionAtelier.Data.dll
+D:\Навчання\3 курс\КУРСОВА ТПр\FashionAtelier\FashionAtelier.TailorService\bin\Debug\FashionAtelier.Shared.dll
+D:\Навчання\3 курс\КУРСОВА ТПр\FashionAtelier\FashionAtelier.TailorService\bin\Debug\FashionAtelier.Data.pdb
+D:\Навчання\3 курс\КУРСОВА ТПр\FashionAtelier\FashionAtelier.TailorService\bin\Debug\FashionAtelier.Shared.pdb
+D:\Навчання\3 курс\КУРСОВА ТПр\FashionAtelier\FashionAtelier.TailorService\obj\Debug\FashionAtelier.TailorService.csproj.AssemblyReference.cache
+D:\Навчання\3 курс\КУРСОВА ТПр\FashionAtelier\FashionAtelier.TailorService\obj\Debug\FashionAtelier.TailorService.csproj.CoreCompileInputs.cache
+D:\Навчання\3 курс\КУРСОВА ТПр\FashionAtelier\FashionAtelier.TailorService\obj\Debug\FashionA.E0502DE7.Up2Date
+D:\Навчання\3 курс\КУРСОВА ТПр\FashionAtelier\FashionAtelier.TailorService\obj\Debug\FashionAtelier.TailorService.dll
+D:\Навчання\3 курс\КУРСОВА ТПр\FashionAtelier\FashionAtelier.TailorService\obj\Debug\FashionAtelier.TailorService.pdb

@@ -1,0 +1,177 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\Навчання\\3 курс\\КУРСОВА ТПр\\FashionAtelier\\FashionAtelier.Server\\FashionAtelier.Server.csproj": {}
+  },
+  "projects": {
+    "D:\\Навчання\\3 курс\\КУРСОВА ТПр\\FashionAtelier\\FashionAtelier.AdminService\\FashionAtelier.AdminService.csproj": {
+      "restore": {
+        "projectUniqueName": "D:\\Навчання\\3 курс\\КУРСОВА ТПр\\FashionAtelier\\FashionAtelier.AdminService\\FashionAtelier.AdminService.csproj",
+        "projectName": "FashionAtelier.AdminService",
+        "projectPath": "D:\\Навчання\\3 курс\\КУРСОВА ТПр\\FashionAtelier\\FashionAtelier.AdminService\\FashionAtelier.AdminService.csproj",
+        "frameworks": {
+          "net48": {
+            "projectReferences": {
+              "D:\\Навчання\\3 курс\\КУРСОВА ТПр\\FashionAtelier\\FashionAtelier.Data\\FashionAtelier.Data.csproj": {
+                "projectPath": "D:\\Навчання\\3 курс\\КУРСОВА ТПр\\FashionAtelier\\FashionAtelier.Data\\FashionAtelier.Data.csproj"
+              },
+              "D:\\Навчання\\3 курс\\КУРСОВА ТПр\\FashionAtelier\\FashionAtelier.Shared\\FashionAtelier.Shared.csproj": {
+                "projectPath": "D:\\Навчання\\3 курс\\КУРСОВА ТПр\\FashionAtelier\\FashionAtelier.Shared\\FashionAtelier.Shared.csproj"
+              }
+            }
+          }
+        }
+      },
+      "frameworks": {
+        "net48": {}
+      }
+    },
+    "D:\\Навчання\\3 курс\\КУРСОВА ТПр\\FashionAtelier\\FashionAtelier.ClientService\\FashionAtelier.ClientService.csproj": {
+      "restore": {
+        "projectUniqueName": "D:\\Навчання\\3 курс\\КУРСОВА ТПр\\FashionAtelier\\FashionAtelier.ClientService\\FashionAtelier.ClientService.csproj",
+        "projectName": "FashionAtelier.ClientService",
+        "projectPath": "D:\\Навчання\\3 курс\\КУРСОВА ТПр\\FashionAtelier\\FashionAtelier.ClientService\\FashionAtelier.ClientService.csproj",
+        "frameworks": {
+          "net48": {
+            "projectReferences": {
+              "D:\\Навчання\\3 курс\\КУРСОВА ТПр\\FashionAtelier\\FashionAtelier.Data\\FashionAtelier.Data.csproj": {
+                "projectPath": "D:\\Навчання\\3 курс\\КУРСОВА ТПр\\FashionAtelier\\FashionAtelier.Data\\FashionAtelier.Data.csproj"
+              },
+              "D:\\Навчання\\3 курс\\КУРСОВА ТПр\\FashionAtelier\\FashionAtelier.Shared\\FashionAtelier.Shared.csproj": {
+                "projectPath": "D:\\Навчання\\3 курс\\КУРСОВА ТПр\\FashionAtelier\\FashionAtelier.Shared\\FashionAtelier.Shared.csproj"
+              }
+            }
+          }
+        }
+      },
+      "frameworks": {
+        "net48": {}
+      }
+    },
+    "D:\\Навчання\\3 курс\\КУРСОВА ТПр\\FashionAtelier\\FashionAtelier.Data\\FashionAtelier.Data.csproj": {
+      "restore": {
+        "projectUniqueName": "D:\\Навчання\\3 курс\\КУРСОВА ТПр\\FashionAtelier\\FashionAtelier.Data\\FashionAtelier.Data.csproj",
+        "projectName": "FashionAtelier.Data",
+        "projectPath": "D:\\Навчання\\3 курс\\КУРСОВА ТПр\\FashionAtelier\\FashionAtelier.Data\\FashionAtelier.Data.csproj",
+        "frameworks": {
+          "net48": {
+            "projectReferences": {
+              "D:\\Навчання\\3 курс\\КУРСОВА ТПр\\FashionAtelier\\FashionAtelier.Shared\\FashionAtelier.Shared.csproj": {
+                "projectPath": "D:\\Навчання\\3 курс\\КУРСОВА ТПр\\FashionAtelier\\FashionAtelier.Shared\\FashionAtelier.Shared.csproj"
+              }
+            }
+          }
+        }
+      },
+      "frameworks": {
+        "net48": {}
+      }
+    },
+    "D:\\Навчання\\3 курс\\КУРСОВА ТПр\\FashionAtelier\\FashionAtelier.Server\\FashionAtelier.Server.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Навчання\\3 курс\\КУРСОВА ТПр\\FashionAtelier\\FashionAtelier.Server\\FashionAtelier.Server.csproj",
+        "projectName": "FashionAtelier.Server",
+        "projectPath": "D:\\Навчання\\3 курс\\КУРСОВА ТПр\\FashionAtelier\\FashionAtelier.Server\\FashionAtelier.Server.csproj",
+        "packagesPath": "C:\\Users\\Alina\\.nuget\\packages\\",
+        "outputPath": "D:\\Навчання\\3 курс\\КУРСОВА ТПр\\FashionAtelier\\FashionAtelier.Server\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Alina\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\Навчання\\3 курс\\КУРСОВА ТПр\\FashionAtelier\\FashionAtelier.AdminService\\FashionAtelier.AdminService.csproj": {
+                "projectPath": "D:\\Навчання\\3 курс\\КУРСОВА ТПр\\FashionAtelier\\FashionAtelier.AdminService\\FashionAtelier.AdminService.csproj"
+              },
+              "D:\\Навчання\\3 курс\\КУРСОВА ТПр\\FashionAtelier\\FashionAtelier.ClientService\\FashionAtelier.ClientService.csproj": {
+                "projectPath": "D:\\Навчання\\3 курс\\КУРСОВА ТПр\\FashionAtelier\\FashionAtelier.ClientService\\FashionAtelier.ClientService.csproj"
+              },
+              "D:\\Навчання\\3 курс\\КУРСОВА ТПр\\FashionAtelier\\FashionAtelier.Data\\FashionAtelier.Data.csproj": {
+                "projectPath": "D:\\Навчання\\3 курс\\КУРСОВА ТПр\\FashionAtelier\\FashionAtelier.Data\\FashionAtelier.Data.csproj"
+              },
+              "D:\\Навчання\\3 курс\\КУРСОВА ТПр\\FashionAtelier\\FashionAtelier.Shared\\FashionAtelier.Shared.csproj": {
+                "projectPath": "D:\\Навчання\\3 курс\\КУРСОВА ТПр\\FashionAtelier\\FashionAtelier.Shared\\FashionAtelier.Shared.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Data.SqlClient": {
+              "target": "Package",
+              "version": "[7.0.1, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.4.0, )"
+            },
+            "System.Data.SqlClient": {
+              "target": "Package",
+              "version": "[4.8.6, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.400/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Навчання\\3 курс\\КУРСОВА ТПр\\FashionAtelier\\FashionAtelier.Shared\\FashionAtelier.Shared.csproj": {
+      "restore": {
+        "projectUniqueName": "D:\\Навчання\\3 курс\\КУРСОВА ТПр\\FashionAtelier\\FashionAtelier.Shared\\FashionAtelier.Shared.csproj",
+        "projectName": "FashionAtelier.Shared",
+        "projectPath": "D:\\Навчання\\3 курс\\КУРСОВА ТПр\\FashionAtelier\\FashionAtelier.Shared\\FashionAtelier.Shared.csproj",
+        "frameworks": {
+          "net48": {
+            "projectReferences": {}
+          }
+        }
+      },
+      "frameworks": {
+        "net48": {}
+      }
+    }
+  }
+}

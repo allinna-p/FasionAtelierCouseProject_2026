@@ -1,0 +1,1378 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{804346C2-D2A1-490A-B3FA-3EF562774AA0}|FashionAtelier.Server\\FashionAtelier.Server.csproj|d:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0440\\fashionatelier\\fashionatelier.server\\controllers\\tailorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{804346C2-D2A1-490A-B3FA-3EF562774AA0}|FashionAtelier.Server\\FashionAtelier.Server.csproj|solutionrelative:fashionatelier.server\\controllers\\tailorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.winformsclient\\forms\\tailordashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|solutionrelative:fashionatelier.winformsclient\\forms\\tailordashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.winformsclient\\forms\\managestockform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|solutionrelative:fashionatelier.winformsclient\\forms\\managestockform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{804346C2-D2A1-490A-B3FA-3EF562774AA0}|FashionAtelier.Server\\FashionAtelier.Server.csproj|d:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0440\\fashionatelier\\fashionatelier.server\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{804346C2-D2A1-490A-B3FA-3EF562774AA0}|FashionAtelier.Server\\FashionAtelier.Server.csproj|solutionrelative:fashionatelier.server\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{804346C2-D2A1-490A-B3FA-3EF562774AA0}|FashionAtelier.Server\\FashionAtelier.Server.csproj|d:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0440\\fashionatelier\\fashionatelier.server\\models\\addstockincomerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{804346C2-D2A1-490A-B3FA-3EF562774AA0}|FashionAtelier.Server\\FashionAtelier.Server.csproj|solutionrelative:fashionatelier.server\\models\\addstockincomerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2277E9C3-0286-4B12-9D00-9370572A128E}|FashionAtelier.AdminService\\FashionAtelier.AdminService.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.adminservice\\services\\stockmanagementservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2277E9C3-0286-4B12-9D00-9370572A128E}|FashionAtelier.AdminService\\FashionAtelier.AdminService.csproj|solutionrelative:fashionatelier.adminservice\\services\\stockmanagementservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46CC23B4-6707-46B5-8480-3AF435997E6A}|FashionAtelier.Data\\FashionAtelier.Data.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.data\\interfaces\\istockrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46CC23B4-6707-46B5-8480-3AF435997E6A}|FashionAtelier.Data\\FashionAtelier.Data.csproj|solutionrelative:fashionatelier.data\\interfaces\\istockrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46CC23B4-6707-46B5-8480-3AF435997E6A}|FashionAtelier.Data\\FashionAtelier.Data.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.data\\repositories\\stockrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46CC23B4-6707-46B5-8480-3AF435997E6A}|FashionAtelier.Data\\FashionAtelier.Data.csproj|solutionrelative:fashionatelier.data\\repositories\\stockrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46CC23B4-6707-46B5-8480-3AF435997E6A}|FashionAtelier.Data\\FashionAtelier.Data.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.data\\repositories\\manufacturerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46CC23B4-6707-46B5-8480-3AF435997E6A}|FashionAtelier.Data\\FashionAtelier.Data.csproj|solutionrelative:fashionatelier.data\\repositories\\manufacturerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.winformsclient\\forms\\analyticsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|solutionrelative:fashionatelier.winformsclient\\forms\\analyticsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{804346C2-D2A1-490A-B3FA-3EF562774AA0}|FashionAtelier.Server\\FashionAtelier.Server.csproj|d:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0440\\fashionatelier\\fashionatelier.server\\controllers\\analyticscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{804346C2-D2A1-490A-B3FA-3EF562774AA0}|FashionAtelier.Server\\FashionAtelier.Server.csproj|solutionrelative:fashionatelier.server\\controllers\\analyticscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.winformsclient\\forms\\managefabricsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|solutionrelative:fashionatelier.winformsclient\\forms\\managefabricsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{804346C2-D2A1-490A-B3FA-3EF562774AA0}|FashionAtelier.Server\\FashionAtelier.Server.csproj|d:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0440\\fashionatelier\\fashionatelier.server\\models\\adminfabriccatalogitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{804346C2-D2A1-490A-B3FA-3EF562774AA0}|FashionAtelier.Server\\FashionAtelier.Server.csproj|solutionrelative:fashionatelier.server\\models\\adminfabriccatalogitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{804346C2-D2A1-490A-B3FA-3EF562774AA0}|FashionAtelier.Server\\FashionAtelier.Server.csproj|d:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0440\\fashionatelier\\fashionatelier.server\\models\\adminmanufactureritem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{804346C2-D2A1-490A-B3FA-3EF562774AA0}|FashionAtelier.Server\\FashionAtelier.Server.csproj|solutionrelative:fashionatelier.server\\models\\adminmanufactureritem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{804346C2-D2A1-490A-B3FA-3EF562774AA0}|FashionAtelier.Server\\FashionAtelier.Server.csproj|d:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0440\\fashionatelier\\fashionatelier.server\\models\\adminmodelcatalogitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{804346C2-D2A1-490A-B3FA-3EF562774AA0}|FashionAtelier.Server\\FashionAtelier.Server.csproj|solutionrelative:fashionatelier.server\\models\\adminmodelcatalogitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{804346C2-D2A1-490A-B3FA-3EF562774AA0}|FashionAtelier.Server\\FashionAtelier.Server.csproj|d:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0440\\fashionatelier\\fashionatelier.server\\models\\createmodelrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{804346C2-D2A1-490A-B3FA-3EF562774AA0}|FashionAtelier.Server\\FashionAtelier.Server.csproj|solutionrelative:fashionatelier.server\\models\\createmodelrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.winformsclient\\forms\\createorderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|solutionrelative:fashionatelier.winformsclient\\forms\\createorderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{804346C2-D2A1-490A-B3FA-3EF562774AA0}|FashionAtelier.Server\\FashionAtelier.Server.csproj|d:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0440\\fashionatelier\\fashionatelier.server\\models\\adminlookupmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{804346C2-D2A1-490A-B3FA-3EF562774AA0}|FashionAtelier.Server\\FashionAtelier.Server.csproj|solutionrelative:fashionatelier.server\\models\\adminlookupmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{804346C2-D2A1-490A-B3FA-3EF562774AA0}|FashionAtelier.Server\\FashionAtelier.Server.csproj|d:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0440\\fashionatelier\\fashionatelier.server\\models\\createorderrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{804346C2-D2A1-490A-B3FA-3EF562774AA0}|FashionAtelier.Server\\FashionAtelier.Server.csproj|solutionrelative:fashionatelier.server\\models\\createorderrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.winformsclient\\forms\\viewordersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|solutionrelative:fashionatelier.winformsclient\\forms\\viewordersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.winformsclient\\forms\\viewordersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|solutionrelative:fashionatelier.winformsclient\\forms\\viewordersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.winformsclient\\forms\\registrationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|solutionrelative:fashionatelier.winformsclient\\forms\\registrationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{804346C2-D2A1-490A-B3FA-3EF562774AA0}|FashionAtelier.Server\\FashionAtelier.Server.csproj|d:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0440\\fashionatelier\\fashionatelier.server\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{804346C2-D2A1-490A-B3FA-3EF562774AA0}|FashionAtelier.Server\\FashionAtelier.Server.csproj|solutionrelative:fashionatelier.server\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.winformsclient\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|solutionrelative:fashionatelier.winformsclient\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.winformsclient\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|solutionrelative:fashionatelier.winformsclient\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46CC23B4-6707-46B5-8480-3AF435997E6A}|FashionAtelier.Data\\FashionAtelier.Data.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.data\\repositories\\fittingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46CC23B4-6707-46B5-8480-3AF435997E6A}|FashionAtelier.Data\\FashionAtelier.Data.csproj|solutionrelative:fashionatelier.data\\repositories\\fittingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.winformsclient\\forms\\fittingsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|solutionrelative:fashionatelier.winformsclient\\forms\\fittingsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.winformsclient\\forms\\fittingsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|solutionrelative:fashionatelier.winformsclient\\forms\\fittingsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{804346C2-D2A1-490A-B3FA-3EF562774AA0}|FashionAtelier.Server\\FashionAtelier.Server.csproj|d:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0440\\fashionatelier\\fashionatelier.server\\models\\createfittingrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{804346C2-D2A1-490A-B3FA-3EF562774AA0}|FashionAtelier.Server\\FashionAtelier.Server.csproj|solutionrelative:fashionatelier.server\\models\\createfittingrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11643420-80E4-45F1-960C-AAF5704BE015}|FashionAtelier.Shared\\FashionAtelier.Shared.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.shared\\responses\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11643420-80E4-45F1-960C-AAF5704BE015}|FashionAtelier.Shared\\FashionAtelier.Shared.csproj|solutionrelative:fashionatelier.shared\\responses\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.winformsclient\\forms\\clientfittingsviewform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|solutionrelative:fashionatelier.winformsclient\\forms\\clientfittingsviewform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.winformsclient\\forms\\clientdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|solutionrelative:fashionatelier.winformsclient\\forms\\clientdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.winformsclient\\forms\\clientdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|solutionrelative:fashionatelier.winformsclient\\forms\\clientdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{804346C2-D2A1-490A-B3FA-3EF562774AA0}|FashionAtelier.Server\\FashionAtelier.Server.csproj|d:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0440\\fashionatelier\\fashionatelier.server\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{804346C2-D2A1-490A-B3FA-3EF562774AA0}|FashionAtelier.Server\\FashionAtelier.Server.csproj|solutionrelative:fashionatelier.server\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{804346C2-D2A1-490A-B3FA-3EF562774AA0}|FashionAtelier.Server\\FashionAtelier.Server.csproj|d:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0440\\fashionatelier\\fashionatelier.server\\models\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{804346C2-D2A1-490A-B3FA-3EF562774AA0}|FashionAtelier.Server\\FashionAtelier.Server.csproj|solutionrelative:fashionatelier.server\\models\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{804346C2-D2A1-490A-B3FA-3EF562774AA0}|FashionAtelier.Server\\FashionAtelier.Server.csproj|d:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0440\\fashionatelier\\fashionatelier.server\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{804346C2-D2A1-490A-B3FA-3EF562774AA0}|FashionAtelier.Server\\FashionAtelier.Server.csproj|solutionrelative:fashionatelier.server\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC6EA845-E6DE-4E88-96E5-78D16DA8F27E}|FashionAtelier.ClientService\\FashionAtelier.ClientService.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.clientservice\\services\\clientorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC6EA845-E6DE-4E88-96E5-78D16DA8F27E}|FashionAtelier.ClientService\\FashionAtelier.ClientService.csproj|solutionrelative:fashionatelier.clientservice\\services\\clientorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{804346C2-D2A1-490A-B3FA-3EF562774AA0}|FashionAtelier.Server\\FashionAtelier.Server.csproj|d:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0440\\fashionatelier\\fashionatelier.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{804346C2-D2A1-490A-B3FA-3EF562774AA0}|FashionAtelier.Server\\FashionAtelier.Server.csproj|solutionrelative:fashionatelier.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{804346C2-D2A1-490A-B3FA-3EF562774AA0}|FashionAtelier.Server\\FashionAtelier.Server.csproj|d:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0440\\fashionatelier\\fashionatelier.server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{804346C2-D2A1-490A-B3FA-3EF562774AA0}|FashionAtelier.Server\\FashionAtelier.Server.csproj|solutionrelative:fashionatelier.server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.winformsclient\\forms\\managefabricsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|solutionrelative:fashionatelier.winformsclient\\forms\\managefabricsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.winformsclient\\forms\\registrationform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|solutionrelative:fashionatelier.winformsclient\\forms\\registrationform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.winformsclient\\forms\\managemodelsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|solutionrelative:fashionatelier.winformsclient\\forms\\managemodelsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.winformsclient\\forms\\clientfittingsviewform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|solutionrelative:fashionatelier.winformsclient\\forms\\clientfittingsviewform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.winformsclient\\forms\\clientfittingsviewform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|solutionrelative:fashionatelier.winformsclient\\forms\\clientfittingsviewform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.winformsclient\\forms\\clientdashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|solutionrelative:fashionatelier.winformsclient\\forms\\clientdashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46CC23B4-6707-46B5-8480-3AF435997E6A}|FashionAtelier.Data\\FashionAtelier.Data.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.data\\repositories\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46CC23B4-6707-46B5-8480-3AF435997E6A}|FashionAtelier.Data\\FashionAtelier.Data.csproj|solutionrelative:fashionatelier.data\\repositories\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46CC23B4-6707-46B5-8480-3AF435997E6A}|FashionAtelier.Data\\FashionAtelier.Data.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.data\\interfaces\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46CC23B4-6707-46B5-8480-3AF435997E6A}|FashionAtelier.Data\\FashionAtelier.Data.csproj|solutionrelative:fashionatelier.data\\interfaces\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.winformsclient\\forms\\tailordashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|solutionrelative:fashionatelier.winformsclient\\forms\\tailordashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111E4CE-A959-4D45-A2AC-E0B59B380CE5}|FashionAtelier.TailorService\\FashionAtelier.TailorService.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.tailorservice\\services\\tailororderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6111E4CE-A959-4D45-A2AC-E0B59B380CE5}|FashionAtelier.TailorService\\FashionAtelier.TailorService.csproj|solutionrelative:fashionatelier.tailorservice\\services\\tailororderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.winformsclient\\forms\\analyticsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|solutionrelative:fashionatelier.winformsclient\\forms\\analyticsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.winformsclient\\forms\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|solutionrelative:fashionatelier.winformsclient\\forms\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2277E9C3-0286-4B12-9D00-9370572A128E}|FashionAtelier.AdminService\\FashionAtelier.AdminService.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.adminservice\\services\\analyticsmanagementservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2277E9C3-0286-4B12-9D00-9370572A128E}|FashionAtelier.AdminService\\FashionAtelier.AdminService.csproj|solutionrelative:fashionatelier.adminservice\\services\\analyticsmanagementservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46CC23B4-6707-46B5-8480-3AF435997E6A}|FashionAtelier.Data\\FashionAtelier.Data.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.data\\repositories\\analyticsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46CC23B4-6707-46B5-8480-3AF435997E6A}|FashionAtelier.Data\\FashionAtelier.Data.csproj|solutionrelative:fashionatelier.data\\repositories\\analyticsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46CC23B4-6707-46B5-8480-3AF435997E6A}|FashionAtelier.Data\\FashionAtelier.Data.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.data\\interfaces\\ianalyticsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46CC23B4-6707-46B5-8480-3AF435997E6A}|FashionAtelier.Data\\FashionAtelier.Data.csproj|solutionrelative:fashionatelier.data\\interfaces\\ianalyticsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11643420-80E4-45F1-960C-AAF5704BE015}|FashionAtelier.Shared\\FashionAtelier.Shared.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.shared\\dtos\\analyticssummarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11643420-80E4-45F1-960C-AAF5704BE015}|FashionAtelier.Shared\\FashionAtelier.Shared.csproj|solutionrelative:fashionatelier.shared\\dtos\\analyticssummarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11643420-80E4-45F1-960C-AAF5704BE015}|FashionAtelier.Shared\\FashionAtelier.Shared.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.shared\\dtos\\analyticsitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11643420-80E4-45F1-960C-AAF5704BE015}|FashionAtelier.Shared\\FashionAtelier.Shared.csproj|solutionrelative:fashionatelier.shared\\dtos\\analyticsitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2277E9C3-0286-4B12-9D00-9370572A128E}|FashionAtelier.AdminService\\FashionAtelier.AdminService.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.adminservice\\services\\ordermanagementservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2277E9C3-0286-4B12-9D00-9370572A128E}|FashionAtelier.AdminService\\FashionAtelier.AdminService.csproj|solutionrelative:fashionatelier.adminservice\\services\\ordermanagementservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.winformsclient\\forms\\fittingsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|solutionrelative:fashionatelier.winformsclient\\forms\\fittingsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2277E9C3-0286-4B12-9D00-9370572A128E}|FashionAtelier.AdminService\\FashionAtelier.AdminService.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.adminservice\\services\\fittingmanagementservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2277E9C3-0286-4B12-9D00-9370572A128E}|FashionAtelier.AdminService\\FashionAtelier.AdminService.csproj|solutionrelative:fashionatelier.adminservice\\services\\fittingmanagementservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46CC23B4-6707-46B5-8480-3AF435997E6A}|FashionAtelier.Data\\FashionAtelier.Data.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.data\\interfaces\\ifittingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46CC23B4-6707-46B5-8480-3AF435997E6A}|FashionAtelier.Data\\FashionAtelier.Data.csproj|solutionrelative:fashionatelier.data\\interfaces\\ifittingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11643420-80E4-45F1-960C-AAF5704BE015}|FashionAtelier.Shared\\FashionAtelier.Shared.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.shared\\dtos\\fittingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11643420-80E4-45F1-960C-AAF5704BE015}|FashionAtelier.Shared\\FashionAtelier.Shared.csproj|solutionrelative:fashionatelier.shared\\dtos\\fittingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.winformsclient\\forms\\createorderform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|solutionrelative:fashionatelier.winformsclient\\forms\\createorderform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.winformsclient\\forms\\createorderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|solutionrelative:fashionatelier.winformsclient\\forms\\createorderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11643420-80E4-45F1-960C-AAF5704BE015}|FashionAtelier.Shared\\FashionAtelier.Shared.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.shared\\dtos\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11643420-80E4-45F1-960C-AAF5704BE015}|FashionAtelier.Shared\\FashionAtelier.Shared.csproj|solutionrelative:fashionatelier.shared\\dtos\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11643420-80E4-45F1-960C-AAF5704BE015}|FashionAtelier.Shared\\FashionAtelier.Shared.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.shared\\dtos\\tailordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11643420-80E4-45F1-960C-AAF5704BE015}|FashionAtelier.Shared\\FashionAtelier.Shared.csproj|solutionrelative:fashionatelier.shared\\dtos\\tailordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11643420-80E4-45F1-960C-AAF5704BE015}|FashionAtelier.Shared\\FashionAtelier.Shared.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.shared\\dtos\\clientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11643420-80E4-45F1-960C-AAF5704BE015}|FashionAtelier.Shared\\FashionAtelier.Shared.csproj|solutionrelative:fashionatelier.shared\\dtos\\clientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46CC23B4-6707-46B5-8480-3AF435997E6A}|FashionAtelier.Data\\FashionAtelier.Data.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.data\\repositories\\fabricrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46CC23B4-6707-46B5-8480-3AF435997E6A}|FashionAtelier.Data\\FashionAtelier.Data.csproj|solutionrelative:fashionatelier.data\\repositories\\fabricrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2277E9C3-0286-4B12-9D00-9370572A128E}|FashionAtelier.AdminService\\FashionAtelier.AdminService.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.adminservice\\services\\modelmanagementservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2277E9C3-0286-4B12-9D00-9370572A128E}|FashionAtelier.AdminService\\FashionAtelier.AdminService.csproj|solutionrelative:fashionatelier.adminservice\\services\\modelmanagementservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.winformsclient\\forms\\admindashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|solutionrelative:fashionatelier.winformsclient\\forms\\admindashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.winformsclient\\forms\\managestockform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|solutionrelative:fashionatelier.winformsclient\\forms\\managestockform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.winformsclient\\forms\\managestockform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|solutionrelative:fashionatelier.winformsclient\\forms\\managestockform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11643420-80E4-45F1-960C-AAF5704BE015}|FashionAtelier.Shared\\FashionAtelier.Shared.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.shared\\dtos\\stocktransactiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11643420-80E4-45F1-960C-AAF5704BE015}|FashionAtelier.Shared\\FashionAtelier.Shared.csproj|solutionrelative:fashionatelier.shared\\dtos\\stocktransactiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46CC23B4-6707-46B5-8480-3AF435997E6A}|FashionAtelier.Data\\FashionAtelier.Data.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.data\\repositories\\modelrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46CC23B4-6707-46B5-8480-3AF435997E6A}|FashionAtelier.Data\\FashionAtelier.Data.csproj|solutionrelative:fashionatelier.data\\repositories\\modelrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46CC23B4-6707-46B5-8480-3AF435997E6A}|FashionAtelier.Data\\FashionAtelier.Data.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.data\\interfaces\\imodelrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46CC23B4-6707-46B5-8480-3AF435997E6A}|FashionAtelier.Data\\FashionAtelier.Data.csproj|solutionrelative:fashionatelier.data\\interfaces\\imodelrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11643420-80E4-45F1-960C-AAF5704BE015}|FashionAtelier.Shared\\FashionAtelier.Shared.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.shared\\dtos\\fashionmodeldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11643420-80E4-45F1-960C-AAF5704BE015}|FashionAtelier.Shared\\FashionAtelier.Shared.csproj|solutionrelative:fashionatelier.shared\\dtos\\fashionmodeldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.winformsclient\\forms\\managefabricsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|solutionrelative:fashionatelier.winformsclient\\forms\\managefabricsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46CC23B4-6707-46B5-8480-3AF435997E6A}|FashionAtelier.Data\\FashionAtelier.Data.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.data\\interfaces\\imanufacturerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46CC23B4-6707-46B5-8480-3AF435997E6A}|FashionAtelier.Data\\FashionAtelier.Data.csproj|solutionrelative:fashionatelier.data\\interfaces\\imanufacturerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11643420-80E4-45F1-960C-AAF5704BE015}|FashionAtelier.Shared\\FashionAtelier.Shared.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.shared\\dtos\\manufacturerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11643420-80E4-45F1-960C-AAF5704BE015}|FashionAtelier.Shared\\FashionAtelier.Shared.csproj|solutionrelative:fashionatelier.shared\\dtos\\manufacturerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2277E9C3-0286-4B12-9D00-9370572A128E}|FashionAtelier.AdminService\\FashionAtelier.AdminService.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.adminservice\\services\\fabricmanagementservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2277E9C3-0286-4B12-9D00-9370572A128E}|FashionAtelier.AdminService\\FashionAtelier.AdminService.csproj|solutionrelative:fashionatelier.adminservice\\services\\fabricmanagementservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46CC23B4-6707-46B5-8480-3AF435997E6A}|FashionAtelier.Data\\FashionAtelier.Data.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.data\\interfaces\\ifabricrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46CC23B4-6707-46B5-8480-3AF435997E6A}|FashionAtelier.Data\\FashionAtelier.Data.csproj|solutionrelative:fashionatelier.data\\interfaces\\ifabricrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46CC23B4-6707-46B5-8480-3AF435997E6A}|FashionAtelier.Data\\FashionAtelier.Data.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.data\\database\\databaseconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46CC23B4-6707-46B5-8480-3AF435997E6A}|FashionAtelier.Data\\FashionAtelier.Data.csproj|solutionrelative:fashionatelier.data\\database\\databaseconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11643420-80E4-45F1-960C-AAF5704BE015}|FashionAtelier.Shared\\FashionAtelier.Shared.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.shared\\dtos\\fabricdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11643420-80E4-45F1-960C-AAF5704BE015}|FashionAtelier.Shared\\FashionAtelier.Shared.csproj|solutionrelative:fashionatelier.shared\\dtos\\fabricdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\fashionatelier.winformsclient\\helpers\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{013C6B28-90E0-403C-9F51-D4CCB2D641BF}|FashionAtelier.WinFormsClient\\FashionAtelier.WinFormsClient.csproj|solutionrelative:fashionatelier.winformsclient\\helpers\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB296A87-7B9D-4CBF-918A-23AFF510C329}|DatabaseScripts{DB296A87-7B9D-4CBF-918A-23AFF510C329}|C:\\Users\\Alina\\Downloads\\FashionAtelierDb.sql||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{804346C2-D2A1-490A-B3FA-3EF562774AA0}|FashionAtelier.Server\\FashionAtelier.Server.csproj|d:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0440\\fashionatelier\\fashionatelier.server\\models\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{804346C2-D2A1-490A-B3FA-3EF562774AA0}|FashionAtelier.Server\\FashionAtelier.Server.csproj|solutionrelative:fashionatelier.server\\models\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 159,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TailorController.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Server\\Controllers\\TailorController.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Server\\Controllers\\TailorController.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Server\\Controllers\\TailorController.cs",
+              "RelativeToolTip": "FashionAtelier.Server\\Controllers\\TailorController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAkwBYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T19:53:03.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Server\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Server\\Controllers\\AdminController.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Server\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "FashionAtelier.Server\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAswCcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T16:23:27.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddStockIncomeRequest.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Server\\Models\\AddStockIncomeRequest.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Server\\Models\\AddStockIncomeRequest.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Server\\Models\\AddStockIncomeRequest.cs",
+              "RelativeToolTip": "FashionAtelier.Server\\Models\\AddStockIncomeRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T20:08:30.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AdminModelCatalogItem.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Server\\Models\\AdminModelCatalogItem.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Server\\Models\\AdminModelCatalogItem.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Server\\Models\\AdminModelCatalogItem.cs",
+              "RelativeToolTip": "FashionAtelier.Server\\Models\\AdminModelCatalogItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T17:07:46.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AnalyticsController.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Server\\Controllers\\AnalyticsController.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Server\\Controllers\\AnalyticsController.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Server\\Controllers\\AnalyticsController.cs",
+              "RelativeToolTip": "FashionAtelier.Server\\Controllers\\AnalyticsController.cs",
+              "ViewState": "AgIAAPMAAAAAAAAAAADwvxMBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T19:38:11.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AdminManufacturerItem.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Server\\Models\\AdminManufacturerItem.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Server\\Models\\AdminManufacturerItem.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Server\\Models\\AdminManufacturerItem.cs",
+              "RelativeToolTip": "FashionAtelier.Server\\Models\\AdminManufacturerItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T18:25:32.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AdminFabricCatalogItem.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Server\\Models\\AdminFabricCatalogItem.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Server\\Models\\AdminFabricCatalogItem.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Server\\Models\\AdminFabricCatalogItem.cs",
+              "RelativeToolTip": "FashionAtelier.Server\\Models\\AdminFabricCatalogItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T18:41:06.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CreateModelRequest.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Server\\Models\\CreateModelRequest.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Server\\Models\\CreateModelRequest.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Server\\Models\\CreateModelRequest.cs",
+              "RelativeToolTip": "FashionAtelier.Server\\Models\\CreateModelRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T17:07:19.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CreateOrderRequest.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Server\\Models\\CreateOrderRequest.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Server\\Models\\CreateOrderRequest.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Server\\Models\\CreateOrderRequest.cs",
+              "RelativeToolTip": "FashionAtelier.Server\\Models\\CreateOrderRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T16:43:57.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AdminLookupModels.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Server\\Models\\AdminLookupModels.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Server\\Models\\AdminLookupModels.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Server\\Models\\AdminLookupModels.cs",
+              "RelativeToolTip": "FashionAtelier.Server\\Models\\AdminLookupModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T16:57:02.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "RegisterRequest.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Server\\Models\\RegisterRequest.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Server\\Models\\RegisterRequest.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Server\\Models\\RegisterRequest.cs",
+              "RelativeToolTip": "FashionAtelier.Server\\Models\\RegisterRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T13:45:19.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Server\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Server\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Server\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "FashionAtelier.Server\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAALAAAAAAAAAAAAAIwMkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T17:20:14.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Server\\Models\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Server\\Models\\LoginRequest.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Server\\Models\\LoginRequest.cs",
+              "RelativeToolTip": "FashionAtelier.Server\\Models\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T17:18:48.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "LoginResponse.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Server\\Models\\LoginResponse.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Server\\Models\\LoginResponse.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Server\\Models\\LoginResponse.cs",
+              "RelativeToolTip": "FashionAtelier.Server\\Models\\LoginResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T17:19:29.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CreateFittingRequest.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Server\\Models\\CreateFittingRequest.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Server\\Models\\CreateFittingRequest.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Server\\Models\\CreateFittingRequest.cs",
+              "RelativeToolTip": "FashionAtelier.Server\\Models\\CreateFittingRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T20:23:07.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ClientController.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Server\\Controllers\\ClientController.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Server\\Controllers\\ClientController.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Server\\Controllers\\ClientController.cs",
+              "RelativeToolTip": "FashionAtelier.Server\\Controllers\\ClientController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAwwC0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T18:27:15.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Server\\appsettings.json",
+              "RelativeDocumentMoniker": "FashionAtelier.Server\\appsettings.json",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Server\\appsettings.json",
+              "RelativeToolTip": "FashionAtelier.Server\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-25T17:10:49.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Server\\Program.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Server\\Program.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Server\\Program.cs",
+              "RelativeToolTip": "FashionAtelier.Server\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T17:20:33.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "FashionAtelierDb.sql",
+              "DocumentMoniker": "C:\\Users\\Alina\\Downloads\\FashionAtelierDb.sql",
+              "ToolTip": "C:\\Users\\Alina\\Downloads\\FashionAtelierDb.sql",
+              "ViewState": "AgIAAMkAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-05-25T16:17:54.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ManageStockForm.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\ManageStockForm.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.WinFormsClient\\Forms\\ManageStockForm.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\ManageStockForm.cs",
+              "RelativeToolTip": "FashionAtelier.WinFormsClient\\Forms\\ManageStockForm.cs",
+              "ViewState": "AgIAAPAAAAAAAAAAAAAAwBEBAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T17:56:13.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StockRepository.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Data\\Repositories\\StockRepository.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Data\\Repositories\\StockRepository.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Data\\Repositories\\StockRepository.cs",
+              "RelativeToolTip": "FashionAtelier.Data\\Repositories\\StockRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T17:46:28.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IStockRepository.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Data\\Interfaces\\IStockRepository.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Data\\Interfaces\\IStockRepository.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Data\\Interfaces\\IStockRepository.cs",
+              "RelativeToolTip": "FashionAtelier.Data\\Interfaces\\IStockRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T17:45:54.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TailorDashboard.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\TailorDashboard.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.WinFormsClient\\Forms\\TailorDashboard.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\TailorDashboard.cs",
+              "RelativeToolTip": "FashionAtelier.WinFormsClient\\Forms\\TailorDashboard.cs",
+              "ViewState": "AgIAAKwAAAAAAAAAAADwvx4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T13:52:02.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ManufacturerRepository.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Data\\Repositories\\ManufacturerRepository.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Data\\Repositories\\ManufacturerRepository.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Data\\Repositories\\ManufacturerRepository.cs",
+              "RelativeToolTip": "FashionAtelier.Data\\Repositories\\ManufacturerRepository.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAiwDAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T14:38:16.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StockManagementService.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.AdminService\\Services\\StockManagementService.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.AdminService\\Services\\StockManagementService.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.AdminService\\Services\\StockManagementService.cs",
+              "RelativeToolTip": "FashionAtelier.AdminService\\Services\\StockManagementService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T17:47:00.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AnalyticsForm.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\AnalyticsForm.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.WinFormsClient\\Forms\\AnalyticsForm.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\AnalyticsForm.cs",
+              "RelativeToolTip": "FashionAtelier.WinFormsClient\\Forms\\AnalyticsForm.cs",
+              "ViewState": "AgIAAP8AAAAAAAAAAAAqwCgBAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T19:23:14.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ManageFabricsForm.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\ManageFabricsForm.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.WinFormsClient\\Forms\\ManageFabricsForm.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\ManageFabricsForm.cs",
+              "RelativeToolTip": "FashionAtelier.WinFormsClient\\Forms\\ManageFabricsForm.cs",
+              "ViewState": "AgIAAMkBAAAAAAAAAAA0wNwBAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T14:27:16.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CreateOrderForm.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\CreateOrderForm.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.WinFormsClient\\Forms\\CreateOrderForm.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\CreateOrderForm.cs",
+              "RelativeToolTip": "FashionAtelier.WinFormsClient\\Forms\\CreateOrderForm.cs",
+              "ViewState": "AgIAAAkBAAAAAAAAAAAzwBsBAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T18:22:49.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ViewOrdersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\ViewOrdersForm.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.WinFormsClient\\Forms\\ViewOrdersForm.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\ViewOrdersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "FashionAtelier.WinFormsClient\\Forms\\ViewOrdersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T18:28:54.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "RegistrationForm.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\RegistrationForm.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.WinFormsClient\\Forms\\RegistrationForm.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\RegistrationForm.cs",
+              "RelativeToolTip": "FashionAtelier.WinFormsClient\\Forms\\RegistrationForm.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAgwJYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T20:16:04.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ViewOrdersForm.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\ViewOrdersForm.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.WinFormsClient\\Forms\\ViewOrdersForm.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\ViewOrdersForm.cs",
+              "RelativeToolTip": "FashionAtelier.WinFormsClient\\Forms\\ViewOrdersForm.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAqwJ0AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T18:29:16.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.WinFormsClient\\Forms\\LoginForm.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "FashionAtelier.WinFormsClient\\Forms\\LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T13:34:07.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "FittingsForm.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\FittingsForm.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.WinFormsClient\\Forms\\FittingsForm.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\FittingsForm.cs",
+              "RelativeToolTip": "FashionAtelier.WinFormsClient\\Forms\\FittingsForm.cs",
+              "ViewState": "AgIAABYBAAAAAAAAAADwvzsBAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T18:38:38.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.WinFormsClient\\Forms\\LoginForm.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\LoginForm.cs",
+              "RelativeToolTip": "FashionAtelier.WinFormsClient\\Forms\\LoginForm.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAowI4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T20:17:24.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "FittingRepository.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Data\\Repositories\\FittingRepository.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Data\\Repositories\\FittingRepository.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Data\\Repositories\\FittingRepository.cs",
+              "RelativeToolTip": "FashionAtelier.Data\\Repositories\\FittingRepository.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAiwG0AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T18:35:57.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "FittingsForm.Designer.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\FittingsForm.Designer.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.WinFormsClient\\Forms\\FittingsForm.Designer.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\FittingsForm.Designer.cs",
+              "RelativeToolTip": "FashionAtelier.WinFormsClient\\Forms\\FittingsForm.Designer.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAqwEcAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T18:38:51.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ClientDashboard.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\ClientDashboard.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.WinFormsClient\\Forms\\ClientDashboard.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\ClientDashboard.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "FashionAtelier.WinFormsClient\\Forms\\ClientDashboard.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T19:35:48.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Shared\\Responses\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Shared\\Responses\\ApiResponse.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Shared\\Responses\\ApiResponse.cs",
+              "RelativeToolTip": "FashionAtelier.Shared\\Responses\\ApiResponse.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAQwDkAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T19:48:08.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ClientDashboard.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\ClientDashboard.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.WinFormsClient\\Forms\\ClientDashboard.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\ClientDashboard.cs",
+              "RelativeToolTip": "FashionAtelier.WinFormsClient\\Forms\\ClientDashboard.cs",
+              "ViewState": "AgIAABABAAAAAAAAAAAqwDMBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T13:50:23.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ClientFittingsViewForm.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\ClientFittingsViewForm.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.WinFormsClient\\Forms\\ClientFittingsViewForm.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\ClientFittingsViewForm.cs",
+              "RelativeToolTip": "FashionAtelier.WinFormsClient\\Forms\\ClientFittingsViewForm.cs",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAqwKsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T16:06:33.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ClientOrderService.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.ClientService\\Services\\ClientOrderService.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.ClientService\\Services\\ClientOrderService.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.ClientService\\Services\\ClientOrderService.cs",
+              "RelativeToolTip": "FashionAtelier.ClientService\\Services\\ClientOrderService.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAkwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T16:00:52.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ManageFabricsForm.Designer.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\ManageFabricsForm.Designer.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.WinFormsClient\\Forms\\ManageFabricsForm.Designer.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\ManageFabricsForm.Designer.cs",
+              "RelativeToolTip": "FashionAtelier.WinFormsClient\\Forms\\ManageFabricsForm.Designer.cs",
+              "ViewState": "AgIAANIAAAAAAAAAAAAYwNYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T14:31:53.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ManageModelsForm.Designer.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\ManageModelsForm.Designer.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.WinFormsClient\\Forms\\ManageModelsForm.Designer.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\ManageModelsForm.Designer.cs",
+              "RelativeToolTip": "FashionAtelier.WinFormsClient\\Forms\\ManageModelsForm.Designer.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAIwHEAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T18:26:57.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "RegistrationForm.Designer.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\RegistrationForm.Designer.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.WinFormsClient\\Forms\\RegistrationForm.Designer.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\RegistrationForm.Designer.cs",
+              "RelativeToolTip": "FashionAtelier.WinFormsClient\\Forms\\RegistrationForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T13:13:16.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ClientFittingsViewForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\ClientFittingsViewForm.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.WinFormsClient\\Forms\\ClientFittingsViewForm.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\ClientFittingsViewForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "FashionAtelier.WinFormsClient\\Forms\\ClientFittingsViewForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T16:06:21.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ClientFittingsViewForm.Designer.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\ClientFittingsViewForm.Designer.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.WinFormsClient\\Forms\\ClientFittingsViewForm.Designer.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\ClientFittingsViewForm.Designer.cs",
+              "RelativeToolTip": "FashionAtelier.WinFormsClient\\Forms\\ClientFittingsViewForm.Designer.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAqwEEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T16:06:48.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ClientDashboard.Designer.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\ClientDashboard.Designer.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.WinFormsClient\\Forms\\ClientDashboard.Designer.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\ClientDashboard.Designer.cs",
+              "RelativeToolTip": "FashionAtelier.WinFormsClient\\Forms\\ClientDashboard.Designer.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAIwE8AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T16:04:09.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "AdminDashboard.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\AdminDashboard.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.WinFormsClient\\Forms\\AdminDashboard.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\AdminDashboard.cs",
+              "RelativeToolTip": "FashionAtelier.WinFormsClient\\Forms\\AdminDashboard.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAkwDoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T20:20:01.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "IOrderRepository.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Data\\Interfaces\\IOrderRepository.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Data\\Interfaces\\IOrderRepository.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Data\\Interfaces\\IOrderRepository.cs",
+              "RelativeToolTip": "FashionAtelier.Data\\Interfaces\\IOrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T18:16:46.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Data\\Repositories\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Data\\Repositories\\OrderRepository.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Data\\Repositories\\OrderRepository.cs",
+              "RelativeToolTip": "FashionAtelier.Data\\Repositories\\OrderRepository.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAqwKAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T18:17:12.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "TailorDashboard.Designer.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\TailorDashboard.Designer.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.WinFormsClient\\Forms\\TailorDashboard.Designer.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\TailorDashboard.Designer.cs",
+              "RelativeToolTip": "FashionAtelier.WinFormsClient\\Forms\\TailorDashboard.Designer.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAIwGIAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T15:08:20.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "TailorOrderService.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.TailorService\\Services\\TailorOrderService.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.TailorService\\Services\\TailorOrderService.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.TailorService\\Services\\TailorOrderService.cs",
+              "RelativeToolTip": "FashionAtelier.TailorService\\Services\\TailorOrderService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAkwCkAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T15:04:14.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "AnalyticsManagementService.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.AdminService\\Services\\AnalyticsManagementService.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.AdminService\\Services\\AnalyticsManagementService.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.AdminService\\Services\\AnalyticsManagementService.cs",
+              "RelativeToolTip": "FashionAtelier.AdminService\\Services\\AnalyticsManagementService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowEMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T19:22:00.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "AnalyticsForm.Designer.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\AnalyticsForm.Designer.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.WinFormsClient\\Forms\\AnalyticsForm.Designer.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\AnalyticsForm.Designer.cs",
+              "RelativeToolTip": "FashionAtelier.WinFormsClient\\Forms\\AnalyticsForm.Designer.cs",
+              "ViewState": "AgIAAKsAAAAAAAAAAAAqwLIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T19:32:04.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "AnalyticsRepository.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Data\\Repositories\\AnalyticsRepository.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Data\\Repositories\\AnalyticsRepository.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Data\\Repositories\\AnalyticsRepository.cs",
+              "RelativeToolTip": "FashionAtelier.Data\\Repositories\\AnalyticsRepository.cs",
+              "ViewState": "AgIAANAAAAAAAAAAAADwv/IAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T19:21:30.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "IAnalyticsRepository.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Data\\Interfaces\\IAnalyticsRepository.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Data\\Interfaces\\IAnalyticsRepository.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Data\\Interfaces\\IAnalyticsRepository.cs",
+              "RelativeToolTip": "FashionAtelier.Data\\Interfaces\\IAnalyticsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T19:21:09.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "AnalyticsSummaryDto.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Shared\\DTOs\\AnalyticsSummaryDto.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Shared\\DTOs\\AnalyticsSummaryDto.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Shared\\DTOs\\AnalyticsSummaryDto.cs",
+              "RelativeToolTip": "FashionAtelier.Shared\\DTOs\\AnalyticsSummaryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T19:20:31.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "AnalyticsItemDto.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Shared\\DTOs\\AnalyticsItemDto.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Shared\\DTOs\\AnalyticsItemDto.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Shared\\DTOs\\AnalyticsItemDto.cs",
+              "RelativeToolTip": "FashionAtelier.Shared\\DTOs\\AnalyticsItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T19:20:07.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "OrderManagementService.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.AdminService\\Services\\OrderManagementService.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.AdminService\\Services\\OrderManagementService.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.AdminService\\Services\\OrderManagementService.cs",
+              "RelativeToolTip": "FashionAtelier.AdminService\\Services\\OrderManagementService.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAAAFgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T18:17:49.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "FittingsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\FittingsForm.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.WinFormsClient\\Forms\\FittingsForm.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\FittingsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "FashionAtelier.WinFormsClient\\Forms\\FittingsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T18:38:20.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "FittingManagementService.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.AdminService\\Services\\FittingManagementService.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.AdminService\\Services\\FittingManagementService.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.AdminService\\Services\\FittingManagementService.cs",
+              "RelativeToolTip": "FashionAtelier.AdminService\\Services\\FittingManagementService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwDkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T18:36:33.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "IFittingRepository.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Data\\Interfaces\\IFittingRepository.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Data\\Interfaces\\IFittingRepository.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Data\\Interfaces\\IFittingRepository.cs",
+              "RelativeToolTip": "FashionAtelier.Data\\Interfaces\\IFittingRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T18:35:36.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "FittingDto.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Shared\\DTOs\\FittingDto.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Shared\\DTOs\\FittingDto.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Shared\\DTOs\\FittingDto.cs",
+              "RelativeToolTip": "FashionAtelier.Shared\\DTOs\\FittingDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T18:35:03.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "CreateOrderForm.Designer.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\CreateOrderForm.Designer.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.WinFormsClient\\Forms\\CreateOrderForm.Designer.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\CreateOrderForm.Designer.cs",
+              "RelativeToolTip": "FashionAtelier.WinFormsClient\\Forms\\CreateOrderForm.Designer.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAqwG0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T18:23:06.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "CreateOrderForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\CreateOrderForm.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.WinFormsClient\\Forms\\CreateOrderForm.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\CreateOrderForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "FashionAtelier.WinFormsClient\\Forms\\CreateOrderForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T18:22:28.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "OrderDto.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Shared\\DTOs\\OrderDto.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Shared\\DTOs\\OrderDto.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Shared\\DTOs\\OrderDto.cs",
+              "RelativeToolTip": "FashionAtelier.Shared\\DTOs\\OrderDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T18:16:16.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "TailorDto.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Shared\\DTOs\\TailorDto.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Shared\\DTOs\\TailorDto.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Shared\\DTOs\\TailorDto.cs",
+              "RelativeToolTip": "FashionAtelier.Shared\\DTOs\\TailorDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T18:15:55.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "ClientDto.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Shared\\DTOs\\ClientDto.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Shared\\DTOs\\ClientDto.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Shared\\DTOs\\ClientDto.cs",
+              "RelativeToolTip": "FashionAtelier.Shared\\DTOs\\ClientDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T18:15:28.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "AdminDashboard.Designer.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\AdminDashboard.Designer.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.WinFormsClient\\Forms\\AdminDashboard.Designer.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\AdminDashboard.Designer.cs",
+              "RelativeToolTip": "FashionAtelier.WinFormsClient\\Forms\\AdminDashboard.Designer.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAIBJwFAAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T16:26:30.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "ModelManagementService.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.AdminService\\Services\\ModelManagementService.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.AdminService\\Services\\ModelManagementService.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.AdminService\\Services\\ModelManagementService.cs",
+              "RelativeToolTip": "FashionAtelier.AdminService\\Services\\ModelManagementService.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAmwGMAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T18:20:19.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "FabricRepository.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Data\\Repositories\\FabricRepository.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Data\\Repositories\\FabricRepository.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Data\\Repositories\\FabricRepository.cs",
+              "RelativeToolTip": "FashionAtelier.Data\\Repositories\\FabricRepository.cs",
+              "ViewState": "AgIAAIgAAAAAAAAAAIBJwKEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T14:21:55.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "ManageStockForm.Designer.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\ManageStockForm.Designer.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.WinFormsClient\\Forms\\ManageStockForm.Designer.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\ManageStockForm.Designer.cs",
+              "RelativeToolTip": "FashionAtelier.WinFormsClient\\Forms\\ManageStockForm.Designer.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAuwHAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T17:56:39.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "ManageStockForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\ManageStockForm.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.WinFormsClient\\Forms\\ManageStockForm.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\ManageStockForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "FashionAtelier.WinFormsClient\\Forms\\ManageStockForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T17:55:58.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "StockTransactionDto.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Shared\\DTOs\\StockTransactionDto.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Shared\\DTOs\\StockTransactionDto.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Shared\\DTOs\\StockTransactionDto.cs",
+              "RelativeToolTip": "FashionAtelier.Shared\\DTOs\\StockTransactionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T17:53:56.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "ModelRepository.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Data\\Repositories\\ModelRepository.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Data\\Repositories\\ModelRepository.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Data\\Repositories\\ModelRepository.cs",
+              "RelativeToolTip": "FashionAtelier.Data\\Repositories\\ModelRepository.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAqwLYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T18:16:59.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "IModelRepository.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Data\\Interfaces\\IModelRepository.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Data\\Interfaces\\IModelRepository.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Data\\Interfaces\\IModelRepository.cs",
+              "RelativeToolTip": "FashionAtelier.Data\\Interfaces\\IModelRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T18:16:19.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "FashionModelDto.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Shared\\DTOs\\FashionModelDto.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Shared\\DTOs\\FashionModelDto.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Shared\\DTOs\\FashionModelDto.cs",
+              "RelativeToolTip": "FashionAtelier.Shared\\DTOs\\FashionModelDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T18:12:43.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "ManageFabricsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\ManageFabricsForm.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.WinFormsClient\\Forms\\ManageFabricsForm.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Forms\\ManageFabricsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "FashionAtelier.WinFormsClient\\Forms\\ManageFabricsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T14:48:48.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "IManufacturerRepository.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Data\\Interfaces\\IManufacturerRepository.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Data\\Interfaces\\IManufacturerRepository.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Data\\Interfaces\\IManufacturerRepository.cs",
+              "RelativeToolTip": "FashionAtelier.Data\\Interfaces\\IManufacturerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T14:38:04.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "ManufacturerDto.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Shared\\DTOs\\ManufacturerDto.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Shared\\DTOs\\ManufacturerDto.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Shared\\DTOs\\ManufacturerDto.cs",
+              "RelativeToolTip": "FashionAtelier.Shared\\DTOs\\ManufacturerDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T14:37:50.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "FabricManagementService.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.AdminService\\Services\\FabricManagementService.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.AdminService\\Services\\FabricManagementService.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.AdminService\\Services\\FabricManagementService.cs",
+              "RelativeToolTip": "FashionAtelier.AdminService\\Services\\FabricManagementService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T14:23:38.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "IFabricRepository.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Data\\Interfaces\\IFabricRepository.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Data\\Interfaces\\IFabricRepository.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Data\\Interfaces\\IFabricRepository.cs",
+              "RelativeToolTip": "FashionAtelier.Data\\Interfaces\\IFabricRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T14:21:01.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "DatabaseConnectionFactory.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Data\\Database\\DatabaseConnectionFactory.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Data\\Database\\DatabaseConnectionFactory.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Data\\Database\\DatabaseConnectionFactory.cs",
+              "RelativeToolTip": "FashionAtelier.Data\\Database\\DatabaseConnectionFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T14:19:57.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "FabricDto.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Shared\\DTOs\\FabricDto.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.Shared\\DTOs\\FabricDto.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.Shared\\DTOs\\FabricDto.cs",
+              "RelativeToolTip": "FashionAtelier.Shared\\DTOs\\FabricDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T14:18:19.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "DataBase.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Helpers\\DataBase.cs",
+              "RelativeDocumentMoniker": "FashionAtelier.WinFormsClient\\Helpers\\DataBase.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\3 \u043A\u0443\u0440\u0441\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0440\\FashionAtelier\\FashionAtelier.WinFormsClient\\Helpers\\DataBase.cs",
+              "RelativeToolTip": "FashionAtelier.WinFormsClient\\Helpers\\DataBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T13:37:23.323Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

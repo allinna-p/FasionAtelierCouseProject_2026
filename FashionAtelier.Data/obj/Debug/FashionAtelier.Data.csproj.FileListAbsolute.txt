@@ -1,0 +1,9 @@
+D:\Навчання\3 курс\КУРСОВА ТПр\FashionAtelier\FashionAtelier.Data\bin\Debug\FashionAtelier.Data.dll
+D:\Навчання\3 курс\КУРСОВА ТПр\FashionAtelier\FashionAtelier.Data\bin\Debug\FashionAtelier.Data.pdb
+D:\Навчання\3 курс\КУРСОВА ТПр\FashionAtelier\FashionAtelier.Data\bin\Debug\FashionAtelier.Shared.dll
+D:\Навчання\3 курс\КУРСОВА ТПр\FashionAtelier\FashionAtelier.Data\bin\Debug\FashionAtelier.Shared.pdb
+D:\Навчання\3 курс\КУРСОВА ТПр\FashionAtelier\FashionAtelier.Data\obj\Debug\FashionAtelier.Data.csproj.AssemblyReference.cache
+D:\Навчання\3 курс\КУРСОВА ТПр\FashionAtelier\FashionAtelier.Data\obj\Debug\FashionAtelier.Data.csproj.CoreCompileInputs.cache
+D:\Навчання\3 курс\КУРСОВА ТПр\FashionAtelier\FashionAtelier.Data\obj\Debug\FashionA.FB782119.Up2Date
+D:\Навчання\3 курс\КУРСОВА ТПр\FashionAtelier\FashionAtelier.Data\obj\Debug\FashionAtelier.Data.dll
+D:\Навчання\3 курс\КУРСОВА ТПр\FashionAtelier\FashionAtelier.Data\obj\Debug\FashionAtelier.Data.pdb

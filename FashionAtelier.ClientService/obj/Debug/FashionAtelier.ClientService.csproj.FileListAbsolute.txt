@@ -1,0 +1,11 @@
+D:\Навчання\3 курс\КУРСОВА ТПр\FashionAtelier\FashionAtelier.ClientService\bin\Debug\FashionAtelier.ClientService.dll
+D:\Навчання\3 курс\КУРСОВА ТПр\FashionAtelier\FashionAtelier.ClientService\bin\Debug\FashionAtelier.ClientService.pdb
+D:\Навчання\3 курс\КУРСОВА ТПр\FashionAtelier\FashionAtelier.ClientService\bin\Debug\FashionAtelier.Data.dll
+D:\Навчання\3 курс\КУРСОВА ТПр\FashionAtelier\FashionAtelier.ClientService\bin\Debug\FashionAtelier.Shared.dll
+D:\Навчання\3 курс\КУРСОВА ТПр\FashionAtelier\FashionAtelier.ClientService\bin\Debug\FashionAtelier.Data.pdb
+D:\Навчання\3 курс\КУРСОВА ТПр\FashionAtelier\FashionAtelier.ClientService\bin\Debug\FashionAtelier.Shared.pdb
+D:\Навчання\3 курс\КУРСОВА ТПр\FashionAtelier\FashionAtelier.ClientService\obj\Debug\FashionAtelier.ClientService.csproj.AssemblyReference.cache
+D:\Навчання\3 курс\КУРСОВА ТПр\FashionAtelier\FashionAtelier.ClientService\obj\Debug\FashionAtelier.ClientService.csproj.CoreCompileInputs.cache
+D:\Навчання\3 курс\КУРСОВА ТПр\FashionAtelier\FashionAtelier.ClientService\obj\Debug\FashionA.17ADE8D0.Up2Date
+D:\Навчання\3 курс\КУРСОВА ТПр\FashionAtelier\FashionAtelier.ClientService\obj\Debug\FashionAtelier.ClientService.dll
+D:\Навчання\3 курс\КУРСОВА ТПр\FashionAtelier\FashionAtelier.ClientService\obj\Debug\FashionAtelier.ClientService.pdb

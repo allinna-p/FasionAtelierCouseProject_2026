@@ -1,0 +1,473 @@
+[
+  {
+    "ContainingType": "FashionAtelier.Server.Controllers.AdminController",
+    "Method": "GetClients",
+    "RelativePath": "api/Admin/clients",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FashionAtelier.Server.Controllers.AdminController",
+    "Method": "GetFabrics",
+    "RelativePath": "api/Admin/fabrics",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FashionAtelier.Server.Controllers.AdminController",
+    "Method": "CreateFabric",
+    "RelativePath": "api/Admin/fabrics",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "FashionAtelier.Server.Models.CreateFabricRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FashionAtelier.Server.Controllers.AdminController",
+    "Method": "DeleteFabric",
+    "RelativePath": "api/Admin/fabrics/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FashionAtelier.Server.Controllers.AdminController",
+    "Method": "GetFabricCatalog",
+    "RelativePath": "api/Admin/fabrics/catalog",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FashionAtelier.Server.Controllers.AdminController",
+    "Method": "GetManufacturers",
+    "RelativePath": "api/Admin/manufacturers",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FashionAtelier.Server.Controllers.AdminController",
+    "Method": "CreateManufacturer",
+    "RelativePath": "api/Admin/manufacturers",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "FashionAtelier.Server.Models.CreateManufacturerRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FashionAtelier.Server.Controllers.AdminController",
+    "Method": "GetModels",
+    "RelativePath": "api/Admin/models",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FashionAtelier.Server.Controllers.AdminController",
+    "Method": "CreateModel",
+    "RelativePath": "api/Admin/models",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "FashionAtelier.Server.Models.CreateModelRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FashionAtelier.Server.Controllers.AdminController",
+    "Method": "DeleteModel",
+    "RelativePath": "api/Admin/models/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FashionAtelier.Server.Controllers.AdminController",
+    "Method": "GetModelCatalog",
+    "RelativePath": "api/Admin/models/catalog",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FashionAtelier.Server.Controllers.AdminController",
+    "Method": "GetAllOrders",
+    "RelativePath": "api/Admin/orders",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FashionAtelier.Server.Controllers.AdminController",
+    "Method": "CreateOrder",
+    "RelativePath": "api/Admin/orders",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "FashionAtelier.Server.Models.CreateOrderRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FashionAtelier.Server.Controllers.AdminController",
+    "Method": "GetStockBalances",
+    "RelativePath": "api/Admin/stock",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FashionAtelier.Server.Controllers.AdminController",
+    "Method": "AddStockIncome",
+    "RelativePath": "api/Admin/stock/income",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "FashionAtelier.Server.Models.AddStockIncomeRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FashionAtelier.Server.Controllers.AdminController",
+    "Method": "GetStockTransactions",
+    "RelativePath": "api/Admin/stock/transactions",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FashionAtelier.Server.Controllers.AdminController",
+    "Method": "GetTailors",
+    "RelativePath": "api/Admin/tailors",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FashionAtelier.Server.Controllers.AnalyticsController",
+    "Method": "GetManufacturersByFabricCount",
+    "RelativePath": "api/Analytics/manufacturers",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FashionAtelier.Server.Controllers.AnalyticsController",
+    "Method": "GetOrdersByClients",
+    "RelativePath": "api/Analytics/orders-by-clients",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dateFrom",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "dateTo",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FashionAtelier.Server.Controllers.AnalyticsController",
+    "Method": "GetOrdersByTailors",
+    "RelativePath": "api/Analytics/orders-by-tailors",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dateFrom",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "dateTo",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FashionAtelier.Server.Controllers.AnalyticsController",
+    "Method": "GetPopularFabrics",
+    "RelativePath": "api/Analytics/popular-fabrics",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dateFrom",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "dateTo",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FashionAtelier.Server.Controllers.AnalyticsController",
+    "Method": "GetPopularModels",
+    "RelativePath": "api/Analytics/popular-models",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dateFrom",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "dateTo",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FashionAtelier.Server.Controllers.AnalyticsController",
+    "Method": "GetSummary",
+    "RelativePath": "api/Analytics/summary",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dateFrom",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "dateTo",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FashionAtelier.Server.Controllers.AuthController",
+    "Method": "Login",
+    "RelativePath": "api/Auth/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "FashionAtelier.Server.Models.LoginRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FashionAtelier.Server.Controllers.AuthController",
+    "Method": "Register",
+    "RelativePath": "api/Auth/register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "FashionAtelier.Server.Models.RegisterRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FashionAtelier.Server.Controllers.ClientController",
+    "Method": "GetFittingsByOrderId",
+    "RelativePath": "api/Client/fittings/{orderId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "orderId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FashionAtelier.Server.Controllers.ClientController",
+    "Method": "GetOrdersByClientId",
+    "RelativePath": "api/Client/orders/{clientId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "clientId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FashionAtelier.Server.Controllers.TailorController",
+    "Method": "CreateFitting",
+    "RelativePath": "api/Tailor/fittings",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "FashionAtelier.Server.Models.CreateFittingRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FashionAtelier.Server.Controllers.TailorController",
+    "Method": "GetFittingsByOrderId",
+    "RelativePath": "api/Tailor/fittings/{orderId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "orderId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FashionAtelier.Server.Controllers.TailorController",
+    "Method": "CompleteOrder",
+    "RelativePath": "api/Tailor/orders/{orderId}/complete",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "orderId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FashionAtelier.Server.Controllers.TailorController",
+    "Method": "StartOrder",
+    "RelativePath": "api/Tailor/orders/{orderId}/start",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "orderId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FashionAtelier.Server.Controllers.TailorController",
+    "Method": "GetOrdersByTailorId",
+    "RelativePath": "api/Tailor/orders/{tailorId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "tailorId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
